@@ -6,4 +6,4 @@
 
 以采购单行为履约判断单位，分别设计供货、质检、物流、资金与售后状态。首期帮助店主判断排单，后续方案补齐质量凭证。
 
-[交互原型](index.html) · [项目文档](docs/case.md) · [界面截图](screenshots/preview.png)
+[在线演示](https://alisadu0607-jpg.github.io/apparel-sourcing-product-case/) · [PRD](docs/case.md) · [界面截图](screenshots/preview.png)
